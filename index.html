@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Meme Site</title>
+
+<style>
+body{
+background:black;
+color:white;
+font-family:Arial;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+}
+
+button{
+padding:18px 35px;
+font-size:20px;
+cursor:pointer;
+border:none;
+border-radius:10px;
+background:#ffd700;
+color:black;
+}
+
+#yazi{
+position:absolute;
+font-size:30px;
+font-weight:bold;
+color:white;
+opacity:0;
+transform:scale(0.5);
+text-shadow:0 0 15px #fff,0 0 40px #ffff00;
+transition:all 3s ease;
+}
+</style>
+</head>
+
+<body>
+
+<button id="buton" onclick="bas()">Gerçeği Öğren</button>
+
+<div id="yazi">DOĞUŞ GAY !!</div>
+
+<audio id="ses">
+<source src="https://www.myinstants.com/media/sounds/illuminati-confirmed.mp3">
+</audio>
+
+<script>
+function bas(){
+
+document.getElementById("ses").play()
+
+document.getElementById("buton").style.display="none"
+
+let yazi = document.getElementById("yazi")
+
+yazi.style.opacity = "1"
+yazi.style.transform = "scale(3)"
+
+}
+</script>
+
+</body>
+</html>
